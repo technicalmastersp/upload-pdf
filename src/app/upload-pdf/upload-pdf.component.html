@@ -1,0 +1,7 @@
+<h3>Upload PDFs (Min 5)</h3>
+
+<input type="file" (change)="onFileChange($event)" multiple accept="application/pdf" />
+
+<p *ngIf="error" style="color:red">{{ error }}</p>
+
+<button (click)="submit()">Submit</button>
